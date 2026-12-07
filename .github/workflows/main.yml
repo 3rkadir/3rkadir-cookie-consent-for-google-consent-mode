@@ -2,8 +2,11 @@ name: Deploy to WordPress.org
 
 on:
   push:
-    tags:
-      - '1.3.3'
+    branches:
+      - main
+  release:
+    types:
+      - published
 
 jobs:
   deploy:
