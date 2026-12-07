@@ -3,7 +3,6 @@ name: Deploy to WordPress.org
 on:
   push:
     tags:
-      - '1.3.4'
 
 jobs:
   deploy:
