@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       3rkadir Cookie Consent Manager for Google Consent Mode
  * Description:       A lightweight cookie consent manager compatible with Google Consent Mode v2. Manages all consent signals for Google Analytics 4, Google Ads and Google Tag Manager.
- * Version:           1.3.3
+ * Version:           1.3.4
  * Requires at least: 7.0
  * Requires PHP:      7.4
  * Author:            3rkadir
